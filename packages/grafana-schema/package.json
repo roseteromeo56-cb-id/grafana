@@ -39,7 +39,7 @@
     "@grafana/tsconfig": "^2.0.0",
     "@rollup/plugin-node-resolve": "16.0.0",
     "esbuild": "0.25.0",
-    "glob": "^11.0.0",
+    "glob": "^14.0.6",
     "rimraf": "6.0.1",
     "rollup": "^4.22.4",
     "rollup-plugin-esbuild": "6.2.0",
